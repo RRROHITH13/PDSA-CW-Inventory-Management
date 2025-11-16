@@ -59,20 +59,4 @@ Algorithms Used
 4. Build and run the project
 5. Use default credentials or register new account
 
- Project Structure
- src/
-├── EAD_APP/
-│ ├── LoginPage.java
-│ ├── Home.java
-│ ├── Products.java
-│ ├── Sales.java
-│ ├── Customer.java
-│ ├── Supplier.java
-│ ├── CurrentStock.java
-│ ├── DemandForecastFrame.java
-│ └── DemandForecaster.java
-├── DB/
-│ └── DB.java
-└── Image/
-└── Test.JPG
 
